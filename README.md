@@ -1,49 +1,49 @@
-# Meliza Joy Bonilla — Personal Portfolio
+Meliza Joy Bonilla — Personal Portfolio
+A responsive personal portfolio website created for CIT 240: Open Source Programming.
 
-A responsive personal portfolio created for **CIT 240: Open Source Programming**.
-
-The website introduces Meliza Joy Bonilla as a fourth-year BSIT student and highlights her
-skills, school experience, learning interests, and portfolio projects.
-
-## Built with
-- HTML5 semantic elements
-- CSS3 (Flexbox, Grid, responsive media queries)
+The website introduces Meliza Joy Bonilla, a fourth-year BSIT student at West Visayas State University – Lambunao Campus. It presents her background, current skills, academic work, learning experience, and contact information.
+Technologies Used
+- HTML5
+- CSS3 (Flexbox, Grid, and responsive media queries)
 - Vanilla JavaScript
-- Google Fonts
-
-## Folder structure
-```text
+- Google Fonts (DM Sans and Playfair Display)
+Project Structure
 meliza_portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
 └── assets/
-    └── profile1.png
-```
-
-## Run locally
+    └── profile.png
+Important: The profile image path used in index.html is assets/profile.png. Create an assets folder beside index.html and place your profile photo inside it. Rename the photo to profile.png, or update the image path in index.html to match your actual filename.
+Portfolio Sections
+- Home: Introduction and links to the Projects and Contact sections.
+- About: Short background, education, and learning goals.
+- Skills: Web basics, office tools, and creative tools.
+- Projects & Experience: Personal Web Portfolio and learning/academic experience.
+- Contact: Email and GitHub link.
+- Footer: Portfolio author and copyright year.
+Run the Website Locally
 1. Download or clone this repository.
-2. Open the project folder.
-3. Double-click `index.html`, or open it using a browser.
-
+2. Open the project folder in Visual Studio Code.
+3. Make sure index.html, style.css, and script.js are in the same folder.
+4. Make sure the assets folder contains profile.png.
+5. Open index.html in a web browser.
 No build tools or frameworks are required.
+GitHub Pages Deployment
+1. Create a public GitHub repository named portfolio (or use your own GitHub Pages repository name).
+2. Upload the contents of this project folder to the repository's root.
+3. Commit and push the files to the main branch.
+4. Open Settings → Pages in the repository.
+5. Under Build and deployment, select Deploy from a branch.
+6. Select branch main and folder /(root), then click Save.
+7. Wait for GitHub Pages to finish publishing. Open the website URL displayed in the Pages settings.
+For a repository named portfolio, the website address usually follows this format:
 
-## Before submitting
-- Replace `your.email@example.com` with your active email address.
-- Add your actual GitHub and LinkedIn profile URLs.
-- Update project details and descriptions with work you have personally completed.
-- Replace the example project information when you add real projects.
-- Check all links and test the page on desktop and mobile.
+https://YOUR-USERNAME.github.io/portfolio/
 
-## GitHub Pages deployment
-1. Create a **public** GitHub repository named `portfolio` or `<your-username>.github.io`.
-2. Upload the files in this folder to the repository root.
-3. Commit and push your changes to the `main` branch.
-4. Open **Settings → Pages** in your GitHub repository.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-6. Wait for GitHub Pages to publish the site and open the URL shown in the Pages settings.
-
-## Author
-Meliza Joy Bonilla  
-BSIT 4-B · West Visayas State University – Lambunao Campus
+Replace YOUR-USERNAME with your GitHub username.
+Author
+Meliza Joy Bonilla
+BSIT 4-B
+West Visayas State University – Lambunao Campus
